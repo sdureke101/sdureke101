@@ -1,4 +1,5 @@
 Hi, I'm Sean 👋
+
 I'm working towards a role in security operations and detection engineering. I like building the whole loop: collecting telemetry, writing detections, attacking my own systems to prove they work, and writing up what I find.
 
 🎓 Master's student; my thesis applies machine learning to intrusion detection
